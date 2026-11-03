@@ -1,512 +1,243 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Natan Oliveira da Silva | Portfólio</title>
-    <link rel="stylesheet" href="css/style.css">
-    <!-- Font Awesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2f0e9">
+  <meta name="description" content="Portfólio de Natan Oliveira da Silva — desenvolvedor de software com foco em backend, integrações e aplicações web.">
+  <meta property="og:title" content="Natan Oliveira — Portfólio">
+  <meta property="og:description" content="Projetos, experiências e tecnologia que venho construindo na prática.">
+  <meta property="og:type" content="website">
+  <title>Natan Oliveira — Portfólio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/script.js"></script>
 </head>
 <body>
-    <!-- Navbar -->
-    <header class="header" id="header">
-        <nav class="nav container">
-            <a href="#" class="nav__logo">Natan Oliveira.</a>
-            
-            <div class="nav__menu" id="nav-menu">
-                <ul class="nav__list">
-                    <li class="nav__item"><a href="#home" class="nav__link active-link">Início</a></li>
-                    <li class="nav__item"><a href="#about" class="nav__link">Sobre</a></li>
-                    <li class="nav__item"><a href="#skills" class="nav__link">Habilidades</a></li>
-                    <li class="nav__item"><a href="#experience" class="nav__link">Experiência</a></li>
-                    <li class="nav__item"><a href="#projects" class="nav__link">Projetos</a></li>
-                    <li class="nav__item"><a href="#contact" class="nav__link">Contato</a></li>
-                </ul>
-                <div class="nav__close" id="nav-close">
-                    <i class="fa-solid fa-xmark"></i>
-                </div>
-            </div>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-            <div class="nav__toggle" id="nav-toggle">
-                <i class="fa-solid fa-bars-staggered"></i>
-            </div>
-        </nav>
-    </header>
+  <header class="site-header" id="topo">
+    <div class="header-inner wrap">
+      <a class="brand" href="#topo" aria-label="Natan Oliveira, início"><span class="brand-mark">n.</span><span>Natan Oliveira</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" id="menu-principal" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#trabalho">O que faço</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#trajetoria">Trajetória</a>
+        <a class="nav-contact" href="#contato">Vamos conversar <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
 
-    <main class="main">
-        <!-- Hero Section -->
-        <section class="home section" id="home">
-            <div class="home__container container grid">
-                <div class="home__data">
-                    <span class="home__greeting">Olá, eu sou o</span>
-                    <h1 class="home__name">Natan Oliveira da Silva</h1>
-                    <h3 class="home__education">Desenvolvedor de Software Backend e Full Stack</h3>
-                    <p class="home__description">
-                        Graduando em Ciência da Computação, focado em criar soluções eficientes e de alta qualidade
-                    </p>
-                    
-                    <div class="home__buttons">
-                        <a href="https://github.com/NatanOliveiraslv" target="_blank" class="button">
-                            <i class="fa-brands fa-github"></i> GitHub
-                        </a>
-                        <a href="https://www.linkedin.com/in/natan-oliveira-silva" target="_blank" class="button button--ghost">
-                            <i class="fa-brands fa-linkedin"></i> LinkedIn
-                        </a>
-                    </div>
-                </div>
-
-                <div class="home__handle">
-                    <img src="assets/profile.jpg" alt="Foto de Perfil do Natan Oliveira da Silva" class="home__img">
-                </div>
-            </div>
-        </section>
-
-        <!-- About Section -->
-        <section class="about section" id="about">
-            <span class="section__subtitle">Minha Introdução</span>
-            <h2 class="section__title">Sobre Mim</h2>
-
-            <div class="about__container container grid">
-                <img src="assets/profile.jpg" alt="Foto sobre mim" class="about__img">
-
-                <div class="about__data">
-                    <div class="about__info">
-                        <div class="about__box">
-                            <i class="fa-solid fa-award about__icon"></i>
-                            <h3 class="about__title">Experiência</h3>
-                            <span class="about__subtitle">3+ Anos em TI</span>
-                        </div>
-                        <div class="about__box">
-                            <i class="fa-solid fa-graduation-cap about__icon"></i>
-                            <h3 class="about__title">Formação</h3>
-                            <span class="about__subtitle">Ciência da Computação (Cursando)</span>
-                        </div>
-                        <div class="about__box">
-                            <i class="fa-solid fa-code about__icon"></i>
-                            <h3 class="about__title">Foco</h3>
-                            <span class="about__subtitle">Backend & Integrações</span>
-                        </div>
-                    </div>
-
-                    <p class="about__description">
-                        Minha trajetória começou em 2022 no suporte técnico focado em e-commerce e integrações complexas. Hoje atuo prestando suporte técnico especializado para sistemas internos do Sicredi em parceria com a TIVIT. Tenho forte base em <strong>tecnologias Back-End (Java e Python)</strong> e sólidas habilidades Full-Stack, sempre buscando criar a melhor arquitetura e a melhor experiência para os usuários finais. Meu objetivo é atuar diretamente na construção de softwares de alto desempenho.
-                    </p>
-
-                    <a href="#projects" class="button">Meus Projetos</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Skills Section -->
-        <section class="skills section" id="skills">
-            <span class="section__subtitle">O que eu domino</span>
-            <h2 class="section__title">Habilidades Técnicas</h2>
-
-            <div class="skills__container container grid">
-                <div class="skills__content">
-                    <h3 class="skills__title">Back-End & Lógica</h3>
-                    
-                    <div class="skills__box">
-                        <div class="skills__group">
-                            <div class="skills__data">
-                                <i class="fa-brands fa-java skills__icon"></i>
-                                <div>
-                                    <h3 class="skills__name">Java & Spring Boot</h3>
-                                    <span class="skills__level">Avançado</span>
-                                </div>
-                            </div>
-                            <div class="skills__data">
-                                <i class="fa-brands fa-python skills__icon"></i>
-                                <div>
-                                    <h3 class="skills__name">Python & Django</h3>
-                                    <span class="skills__level">Intermediário</span>
-                                </div>
-                            </div>
-                            <div class="skills__data">
-                                <i class="fa-solid fa-c skills__icon"></i>
-                                <div>
-                                    <h3 class="skills__name">NodeJs & Javascript</h3>
-                                    <span class="skills__level">Intermediário</span>
-                                </div>
-                            </div>
-                            <div class="skills__data">
-                                <i class="fa-solid fa-database skills__icon"></i>
-                                <div>
-                                    <h3 class="skills__name">SQL</h3>
-                                    <span class="skills__level">Intermediário</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skills__content">
-                    <h3 class="skills__title">Front-End & Ferramentas</h3>
-                    
-                    <div class="skills__box">
-                        <div class="skills__group">
-                            <div class="skills__data">
-                                <i class="fa-brands fa-react skills__icon"></i>
-                                <div>
-                                    <h3 class="skills__name">React</h3>
-                                    <span class="skills__level">Intermediário</span>
-                                </div>
-                            </div>
-                            <div class="skills__data">
-                                <i class="fa-brands fa-css3-alt skills__icon"></i>
-                                <div>
-                                    <h3 class="skills__name">HTML & CSS</h3>
-                                    <span class="skills__level">Avançado</span>
-                                </div>
-                            </div>
-                            <div class="skills__data">
-                                <i class="fa-brands fa-git-alt skills__icon"></i>
-                                <div>
-                                    <h3 class="skills__name">Git & GitHub</h3>
-                                    <span class="skills__level">Avançado</span>
-                                </div>
-                            </div>
-                            <div class="skills__data">
-                                <i class="fa-brands fa-aws skills__icon"></i>
-                                <div>
-                                    <h3 class="skills__name">AWS (Fundamentos)</h3>
-                                    <span class="skills__level">Básico</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="skills__soft">
-               <h3 class="skills__soft-title">Competências Destaque</h3>
-               <div class="skills__soft-container container">
-                   <span class="skill__badge">Arquitetura REST</span>
-                   <span class="skill__badge">Padrões MVC</span>
-                   <span class="skill__badge">POO</span>
-                   <span class="skill__badge">Documentação Técnica</span>
-                   <span class="skill__badge">Resolução de Problemas</span>
-               </div>
-            </div>
-        </section>
-
-        <!-- Experience Section -->
-        <section class="experience section" id="experience">
-            <span class="section__subtitle">Minha Jornada</span>
-            <h2 class="section__title">Experiência Profissional</h2>
-
-            <div class="experience__container container">
-                
-                <div class="experience__timeline">
-                    <!-- Exp 1 -->
-                    <div class="experience__data">
-                        <div class="experience__content">
-                            <h3 class="experience__title">Técnico de Suporte 2</h3>
-                            <span class="experience__company">TIVIT (Sicredi)</span>
-                            <div class="experience__calendar">
-                                <i class="fa-regular fa-calendar"></i> Jan 2024 - Atual
-                            </div>
-                            <p class="experience__description">
-                                Suporte técnico terceirizado para usuários Sicredi (hardware, software e redes). Resolução de incidentes críticos, gerenciamento de chamados e elaboração de documentações, com grande foco em análise de sistemas.
-                            </p>
-                        </div>
-                        <div>
-                            <span class="experience__rounder"></span>
-                            <span class="experience__line"></span>
-                        </div>
-                        <div class="experience__empty"></div>
-                    </div>
-
-                    <!-- Exp 2 -->
-                    <div class="experience__data">
-                        <div class="experience__empty"></div>
-                        <div>
-                            <span class="experience__rounder"></span>
-                            <span class="experience__line"></span>
-                        </div>
-                        <div class="experience__content experience__content-left">
-                            <h3 class="experience__title">Help Desk Junior</h3>
-                            <span class="experience__company">Moovin Plataforma E-commerce</span>
-                            <div class="experience__calendar">
-                                <i class="fa-regular fa-calendar"></i> Nov 2022 - Jan 2024
-                            </div>
-                            <p class="experience__description">
-                                Suporte voltado à tecnologia em plataforma e-commerce B2B/B2C. Análise de logs para falhas de integração. Apoio a desenvolvedores nas integrações com ERPs, Gateways de pagamentos e CRMs.
-                            </p>
-                        </div>
-                    </div>
-                    
-                    <!-- Exp 3 -->
-                    <div class="experience__data">
-                        <div class="experience__content">
-                            <h3 class="experience__title">Jovem Aprendiz</h3>
-                            <span class="experience__company">Soc. de Ônibus Porto Alegrense</span>
-                            <div class="experience__calendar">
-                                <i class="fa-regular fa-calendar"></i> Fev 2020 - Out 2021
-                            </div>
-                            <p class="experience__description">
-                                Auxílio organizativo em rotinas e operações nos ambientes internos da empresa. 
-                            </p>
-                        </div>
-                        <div>
-                            <span class="experience__rounder"></span>
-                            <!-- No line for the last item -->
-                        </div>
-                        <div class="experience__empty"></div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section class="projects section" id="projects">
-            <span class="section__subtitle">Meu Trabalho</span>
-            <h2 class="section__title">Projetos em Destaque</h2>
-
-            <div class="projects__container container grid">
-                
-                <!-- Project Gasto Comum -->
-                <div class="projects__card">
-                    <div class="projects__content">
-                        <div class="projects__header">
-                             <h3 class="projects__title">Gasto-Comum</h3>
-                             <div style="font-size: 1.5rem; color: var(--first-color); display:flex; gap:0.5rem;">
-                                 <i class="fa-brands fa-java"></i>
-                                 <i class="fa-brands fa-react"></i>
-                             </div>
-                        </div>
-                        <p class="projects__description">
-                             Aplicação para divisão de gastos entre participantes. Back-end construído em Spring Boot e Front-end utilizando React.
-                        </p>
-                        <div class="projects__tags">
-                            <span class="projects__tag">Spring Boot</span>
-                            <span class="projects__tag">React</span>
-                        </div>
-                        <div style="display:flex; gap:1rem; margin-top:1rem">
-                            <a href="https://github.com/NatanOliveiraslv/SpringBoot-GastoComum" target="_blank" class="projects__button" style="margin-top:0">
-                                Back-end <i class="fa-solid fa-arrow-right"></i>
-                            </a>
-                            <a href="https://github.com/NatanOliveiraslv/React-GastoComum" target="_blank" class="projects__button" style="margin-top:0">
-                                Front-end <i class="fa-solid fa-arrow-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project Compilador -->
-                <div class="projects__card">
-                    <div class="projects__content">
-                        <div class="projects__header">
-                             <h3 class="projects__title">Compilador</h3>
-                             <i class="fa-solid fa-laptop-code card__icon"></i>
-                        </div>
-                        <p class="projects__description">
-                             Compilador simples em Java com JFlex e CUP, com suporte a estruturas de controle, expressões e impressão.
-                        </p>
-                        <div class="projects__tags">
-                            <span class="projects__tag">Java</span>
-                            <span class="projects__tag">JFlex</span>
-                            <span class="projects__tag">CUP</span>
-                        </div>
-                        <a href="https://github.com/NatanOliveiraslv/Compilador" target="_blank" class="projects__button">
-                            Ver Projeto <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Project Desafio Grafos Creche -->
-                <div class="projects__card">
-                    <div class="projects__content">
-                        <div class="projects__header">
-                             <h3 class="projects__title">Desafio Grafos Creche</h3>
-                             <i class="fa-brands fa-java card__icon"></i>
-                        </div>
-                        <p class="projects__description">
-                            Sistema Java para gerenciamento de creches com estrutura de dados utilizando grafos, onde calcula distâncias e lista adjacências.
-                        </p>
-                        <div class="projects__tags">
-                            <span class="projects__tag">Java</span>
-                            <span class="projects__tag">Grafos</span>
-                        </div>
-                        <a href="https://github.com/NatanOliveiraslv/Desafio-grafos-distancia-creche" target="_blank" class="projects__button">
-                            Ver Projeto <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Project React-costs -->
-                <div class="projects__card">
-                    <div class="projects__content">
-                        <div class="projects__header">
-                             <h3 class="projects__title">React-costs</h3>
-                             <i class="fa-brands fa-react card__icon"></i>
-                        </div>
-                        <p class="projects__description">
-                            Aplicação React para gerenciamento de projetos. Permite cadastro, edição, além de gerenciar serviços prestados.
-                        </p>
-                        <div class="projects__tags">
-                            <span class="projects__tag">React</span>
-                            <span class="projects__tag">JavaScript</span>
-                        </div>
-                        <a href="https://github.com/NatanOliveiraslv/React-costs" target="_blank" class="projects__button">
-                            Ver Projeto <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Project A3_DevWeb_SalaRitter -->
-                <div class="projects__card">
-                    <div class="projects__content">
-                        <div class="projects__header">
-                             <h3 class="projects__title">Sala Ritter</h3>
-                             <i class="fa-brands fa-python card__icon"></i>
-                        </div>
-                        <p class="projects__description">
-                            Projeto de desenvolvimento de um sistema web institucional para organização e gerenciamento de salas.
-                        </p>
-                        <div class="projects__tags">
-                            <span class="projects__tag">Python</span>
-                            <span class="projects__tag">Web</span>
-                        </div>
-                        <a href="https://github.com/NatanOliveiraslv/A3_DevWeb_SalaRitter" target="_blank" class="projects__button">
-                            Ver Projeto <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-                
-                <!-- Project formatura-app -->
-                <div class="projects__card">
-                    <div class="projects__content">
-                        <div class="projects__header">
-                             <h3 class="projects__title">formatura-app</h3>
-                             <i class="fa-brands fa-python card__icon"></i>
-                        </div>
-                        <p class="projects__description">
-                            Plataforma em Django para gerenciamento de eventos de formatura, permitindo confirmação de presença.
-                        </p>
-                        <div class="projects__tags">
-                            <span class="projects__tag">Python</span>
-                            <span class="projects__tag">Django</span>
-                        </div>
-                        <a href="https://github.com/NatanOliveiraslv/formatura-app" target="_blank" class="projects__button">
-                            Ver Projeto <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-                
-                <!-- Project Benchmark-algoritmos-ordenacao -->
-                <div class="projects__card">
-                    <div class="projects__content">
-                        <div class="projects__header">
-                             <h3 class="projects__title">Benchmark Ordenação</h3>
-                             <i class="fa-brands fa-java card__icon"></i>
-                        </div>
-                        <p class="projects__description">
-                            Comparação de algoritmos (Bubble Sort, Insertion Sort e Heap Sort) com diferentes tamanhos de entrada em Java.
-                        </p>
-                        <div class="projects__tags">
-                            <span class="projects__tag">Java</span>
-                            <span class="projects__tag">Algoritmos</span>
-                        </div>
-                        <a href="https://github.com/NatanOliveiraslv/Benchmark-algoritmos-ordenacao" target="_blank" class="projects__button">
-                            Ver Projeto <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-
-            </div>
-            
-            <div style="text-align: center; margin-top: 3rem;">
-               <a href="https://github.com/NatanOliveiraslv" target="_blank" class="button button--ghost">Ver Mais no GitHub</a>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section class="contact section" id="contact">
-            <span class="section__subtitle">Vamos Conversar</span>
-            <h2 class="section__title">Contato</h2>
-
-            <div class="contact__container container">
-                <style>
-                    .contact__cards {
-                        display: grid;
-                        gap: 1.5rem;
-                        grid-template-columns: repeat(1, 1fr);
-                        justify-content: center;
-                    }
-                    @media screen and (min-width: 576px) {
-                        .contact__cards {
-                            grid-template-columns: repeat(3, 1fr);
-                        }
-                    }
-                </style>
-                <div class="contact__info">                    
-                    <div class="contact__cards">
-                        <div class="contact__card">
-                            <i class="fa-regular fa-envelope contact__card-icon"></i>
-                            <h4 class="contact__card-title">E-mail</h4>
-                            <span class="contact__card-data">natanoliveiraslv14@gmail.com</span>
-                            <a href="mailto:natanoliveiraslv14@gmail.com" class="contact__button">
-                                Escrever <i class="fa-solid fa-arrow-right contact__button-icon"></i>
-                            </a>
-                        </div>
-                        
-                        <div class="contact__card">
-                            <i class="fa-brands fa-youtube contact__card-icon"></i>
-                            <h4 class="contact__card-title">YouTube</h4>
-                            <span class="contact__card-data">@natanoliveira17</span>
-                            <a href="https://www.youtube.com/@natanoliveira17" target="_blank" class="contact__button">
-                                Assistir <i class="fa-solid fa-arrow-right contact__button-icon"></i>
-                            </a>
-                        </div>
-
-                        <div class="contact__card">
-                            <i class="fa-brands fa-linkedin contact__card-icon"></i>
-                            <h4 class="contact__card-title">LinkedIn</h4>
-                            <span class="contact__card-data">Natan Oliveira</span>
-                            <a href="https://www.linkedin.com/in/natan-oliveira-silva" target="_blank" class="contact__button">
-                                Conectar <i class="fa-solid fa-arrow-right contact__button-icon"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="footer__container container">
-            <h1 class="footer__title">Natan Oliveira.</h1>
-
-            <ul class="footer__list">
-                <li><a href="#about" class="footer__link">Sobre</a></li>
-                <li><a href="#projects" class="footer__link">Projetos</a></li>
-                <li><a href="#skills" class="footer__link">Habilidades</a></li>
-            </ul>
-
-            <ul class="footer__social">
-                <a href="https://github.com/NatanOliveiraslv" target="_blank" class="footer__social-link">
-                    <i class="fa-brands fa-github"></i>
-                </a>
-                <a href="https://www.linkedin.com/in/natan-oliveira-silva" target="_blank" class="footer__social-link">
-                    <i class="fa-brands fa-linkedin-in"></i>
-                </a>
-            </ul>
-
-            <span class="footer__copy">
-                &#169; Natan Oliveira da Silva. Todos os direitos reservados.
-            </span>
+  <main id="conteudo">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> PORTFÓLIO PESSOAL <span class="eyebrow-year">— 2026</span></p>
+        <h1 id="hero-title">Oi, eu sou<br><span>Natan.</span></h1>
+        <p class="hero-role">Desenvolvedor de software <span>·</span> Backend & aplicações web</p>
+        <p class="hero-intro">Gosto de entender como as coisas funcionam — e de transformar esse entendimento em software. No momento, tenho trabalhado principalmente com Java, Spring Boot, Python e React.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#projetos">Conheça meus projetos <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="https://github.com/NatanOliveiraslv" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
         </div>
-    </footer>
-    
-    <!-- Script JS -->
-    <script src="js/script.js"></script>
+      </div>
+
+      <div class="hero-art" aria-label="Resumo técnico do portfólio">
+        <div class="art-topline"><span>EM CONSTRUÇÃO</span><span>RS, BRASIL</span></div>
+        <div class="code-window">
+          <div class="window-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>natan.java</span><span class="window-state">● working</span></div>
+          <div class="code-content" aria-hidden="true">
+            <span class="line-no">01</span><span><b class="code-purple">public class</b> <b class="code-green">Developer</b> {</span>
+            <span class="line-no">02</span><span class="indent"><b class="code-purple">private final</b> String <b class="code-blue">focus</b> = <b class="code-yellow">"backend"</b>;</span>
+            <span class="line-no">03</span><span class="indent"><b class="code-purple">private final</b> String[] <b class="code-blue">tools</b> = {</span>
+            <span class="line-no">04</span><span class="indent2"><b class="code-yellow">"Java"</b>, <b class="code-yellow">"Spring Boot"</b>,</span>
+            <span class="line-no">05</span><span class="indent2"><b class="code-yellow">"Python"</b>, <b class="code-yellow">"React"</b></span>
+            <span class="line-no">06</span><span class="indent">};</span>
+            <span class="line-no">07</span><span class="indent"><b class="code-purple">void</b> <b class="code-green">build</b>() {</span>
+            <span class="line-no">08</span><span class="indent2">learn(); <b class="code-purple">while</b> (curious) {</span>
+            <span class="line-no">09</span><span class="indent3">try(); build(); improve();</span>
+            <span class="line-no">10</span><span class="indent2">}</span>
+            <span class="line-no">11</span><span class="indent">}</span>
+            <span class="line-no">12</span><span>}</span>
+          </div>
+          <div class="window-footer"><span>UTF-8</span><span>Java</span><span>Ln 12, Col 2</span></div>
+        </div>
+        <div class="art-note"><span class="note-mark">✳</span><span>feito com curiosidade,<br>café e várias tentativas.</span></div>
+        <div class="art-index">01 <span>—</span> 05</div>
+      </div>
+      <div class="hero-bottom"><span>DESENVOLVIMENTO NA PRÁTICA</span><span>ROLE PARA EXPLORAR <b>↓</b></span></div>
+    </section>
+
+    <section class="intro-section section wrap" id="sobre" aria-labelledby="sobre-title">
+      <div class="section-label"><span>01 / SOBRE</span><span>UM POUCO DE CONTEXTO</span></div>
+      <div class="intro-grid">
+        <h2 id="sobre-title">Código é parte do trabalho.<br><em>Entender o problema</em> vem antes.</h2>
+        <figure class="intro-portrait">
+          <div class="portrait-frame">
+            <img src="assets/natan-profile.jpg" alt="Natan Oliveira em sua foto de formatura em Ciência da Computação" width="992" height="1488" loading="lazy">
+          </div>
+          <figcaption><span>CIÊNCIA DA COMPUTAÇÃO</span><span>2025</span></figcaption>
+        </figure>
+        <div class="intro-text">
+          <p>Sou graduado em Ciência da Computação e atuo profissionalmente com tecnologia desde 2022. Minha experiência começou no suporte a plataformas de e-commerce e hoje passa por sistemas, integrações e ferramentas da operação de WhatsApp do Sicredi.</p>
+          <p>Fora do trabalho, desenvolvo projetos para aprender construindo: APIs, aplicações web, um compilador e, atualmente, uma solução de acesso remoto. É nesse processo — pesquisar, implementar, encontrar problemas e ajustar — que venho aprofundando meus conhecimentos em desenvolvimento.</p>
+          <a class="arrow-link" href="https://www.linkedin.com/in/natan-oliveira-silva/" target="_blank" rel="noreferrer">Mais sobre minha trajetória no LinkedIn <span>↗</span></a>
+        </div>
+      </div>
+      <div class="facts-row">
+        <div class="fact"><span class="fact-number">01</span><span class="fact-label">Backend como<br>principal interesse</span></div>
+        <div class="fact"><span class="fact-number">02</span><span class="fact-label">Projetos próprios<br>em evolução</span></div>
+        <div class="fact"><span class="fact-number">03</span><span class="fact-label">Aprendizado<br>na prática</span></div>
+        <div class="fact fact-wide"><span class="fact-number">RS</span><span class="fact-label">Porto Alegre<br>Rio Grande do Sul</span></div>
+      </div>
+    </section>
+
+    <section class="work-section section" id="trabalho" aria-labelledby="trabalho-title">
+      <div class="wrap">
+        <div class="section-label section-label-light"><span>02 / COMO EU TRABALHO</span><span>DO PROBLEMA À IMPLEMENTAÇÃO</span></div>
+        <div class="work-heading">
+          <h2 id="trabalho-title">Gosto de colocar<br><em>a mão no código.</em></h2>
+          <p>Não tenho uma stack única para tudo. Escolho as ferramentas de acordo com o que estou construindo e com o que preciso aprender no caminho.</p>
+        </div>
+        <div class="work-columns">
+          <article class="work-item"><span class="work-count">A / BACKEND</span><h3>Regras e integrações</h3><p>Construção de APIs e serviços com Java/Spring Boot e Python/Django, conectando regras de negócio a bancos relacionais.</p><div class="work-tags"><span>Java</span><span>Spring Boot</span><span>Python</span><span>Django</span></div></article>
+          <article class="work-item"><span class="work-count">B / WEB</span><h3>Interfaces que conversam com a API</h3><p>Desenvolvimento de interfaces com React e JavaScript, integradas a serviços backend e fluxos de autenticação.</p><div class="work-tags"><span>React</span><span>JavaScript</span><span>HTML</span><span>CSS</span></div></article>
+          <article class="work-item"><span class="work-count">C / INVESTIGAÇÃO</span><h3>Entender, testar, corrigir</h3><p>Experiência com análise de logs, investigação de incidentes, requisições a APIs, consultas e documentação técnica.</p><div class="work-tags"><span>SQL</span><span>Git</span><span>Bruno</span><span>Denodo</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-section section wrap" id="projetos" aria-labelledby="projetos-title">
+      <div class="section-label"><span>03 / PROJETOS</span><span>COISAS QUE JÁ SAÍRAM DO PAPEL</span></div>
+      <div class="projects-heading">
+        <div><h2 id="projetos-title">Feito, testado,<br><em>em andamento.</em></h2></div>
+        <p>Uma seleção de projetos pessoais e acadêmicos. Alguns estão mais maduros; outros seguem em desenvolvimento — todos fazem parte do meu processo de aprendizado.</p>
+      </div>
+
+      <article class="featured-project">
+        <div class="featured-visual">
+          <div class="remote-visual-top"><span>PROJETO ATUAL</span><span>01 — 04</span></div>
+          <div class="remote-schematic" aria-hidden="true">
+            <div class="node node-browser"><span class="node-icon">▤</span><b>remote-client</b><small>WEB / REACT</small></div>
+            <div class="connector connector-a"><i></i><span>WebSocket</span></div>
+            <div class="node node-server"><span class="node-icon">⌘</span><b>remote-server</b><small>JAVA / SPRING</small></div>
+            <div class="connector connector-b"><i></i><span>WebSocket</span></div>
+            <div class="node node-agent"><span class="node-icon">▣</span><b>remote-agent</b><small>JAVA</small></div>
+          </div>
+          <div class="remote-visual-bottom"><span>CLIENTE → SERVIDOR → AGENTE</span><span>EM DESENVOLVIMENTO</span></div>
+        </div>
+        <div class="featured-description">
+          <p class="project-kicker">PROJETO EM DESENVOLVIMENTO · JAVA + REACT</p>
+          <h3>Remote Desktop</h3>
+          <p>Uma aplicação de acesso remoto que estou construindo para conectar um cliente web a computadores com um agente instalado. O projeto é dividido em três partes — agente, servidor e cliente — e utiliza WebSocket na comunicação.</p>
+          <div class="project-stack"><span>Java</span><span>Spring Boot</span><span>React</span><span>WebSocket</span></div>
+          <a class="arrow-link" href="https://github.com/NatanOliveiraslv/Remote-desktop" target="_blank" rel="noreferrer">Acompanhar no GitHub <span>↗</span></a>
+        </div>
+      </article>
+
+      <div class="project-grid">
+        <article class="project-card project-card-large">
+          <div class="project-card-top"><span>02 / BACKEND + FRONTEND</span><span class="project-symbol">↗</span></div>
+          <h3>Gasto Comum</h3>
+          <p>Aplicação para registrar despesas compartilhadas, organizar grupos e dividir valores entre participantes. Desenvolvi o backend em Spring Boot e o frontend em React.</p>
+          <div class="project-stack"><span>Java</span><span>Spring Boot</span><span>JWT / OAuth2</span><span>React</span><span>SQL</span></div>
+          <div class="project-links"><a href="https://github.com/NatanOliveiraslv/SpringBoot-GastoComum" target="_blank" rel="noreferrer">Backend ↗</a><a href="https://github.com/NatanOliveiraslv/React-GastoComum" target="_blank" rel="noreferrer">Frontend ↗</a></div>
+        </article>
+        <article class="project-card project-card-accent">
+          <div class="project-card-top"><span>03 / LINGUAGENS FORMAIS</span><span class="project-symbol">{ }</span></div>
+          <h3>Compilador</h3>
+          <p>Um compilador simples em Java, com análise léxica e sintática usando JFlex e CUP. Trabalha com expressões e estruturas de controle.</p>
+          <div class="project-stack"><span>Java</span><span>JFlex</span><span>CUP</span></div>
+          <a class="card-link" href="https://github.com/NatanOliveiraslv/Compilador" target="_blank" rel="noreferrer">Ver código <span>↗</span></a>
+        </article>
+        <article class="project-card">
+          <div class="project-card-top"><span>04 / PYTHON</span><span class="project-symbol">D</span></div>
+          <h3>SalaRitter</h3>
+          <p>Sistema web acadêmico para organização e gerenciamento de salas, desenvolvido com Django.</p>
+          <div class="project-stack"><span>Python</span><span>Django</span><span>PostgreSQL</span></div>
+          <a class="card-link" href="https://github.com/NatanOliveiraslv/A3_DevWeb_SalaRitter" target="_blank" rel="noreferrer">Ver código <span>↗</span></a>
+        </article>
+        <article class="project-card">
+          <div class="project-card-top"><span>05 / ALGORITMOS</span><span class="project-symbol">⌁</span></div>
+          <h3>Benchmark de Ordenação</h3>
+          <p>Comparação de Bubble Sort, Insertion Sort e Heap Sort com diferentes tamanhos de entrada.</p>
+          <div class="project-stack"><span>Java</span><span>Algoritmos</span><span>Estruturas de dados</span></div>
+          <a class="card-link" href="https://github.com/NatanOliveiraslv/Benchmark-algoritmos-ordenacao" target="_blank" rel="noreferrer">Ver código <span>↗</span></a>
+        </article>
+        <article class="project-card">
+          <div class="project-card-top"><span>06 / DJANGO</span><span class="project-symbol">✳</span></div>
+          <h3>Plataforma de Formatura</h3>
+          <p>Aplicação para gerenciamento de eventos de formatura, com confirmação de presença e recursos de apoio à organização.</p>
+          <div class="project-stack"><span>Python</span><span>Django</span></div>
+          <a class="card-link" href="https://github.com/NatanOliveiraslv/formatura-app" target="_blank" rel="noreferrer">Ver código <span>↗</span></a>
+        </article>
+        <article class="project-card">
+          <div class="project-card-top"><span>07 / ESTRUTURAS DE DADOS</span><span class="project-symbol">◇</span></div>
+          <h3>Desafio Grafos — Creche</h3>
+          <p>Exercício em Java que representa relações por grafos, calcula distâncias e lista adjacências.</p>
+          <div class="project-stack"><span>Java</span><span>Grafos</span><span>Algoritmos</span></div>
+          <a class="card-link" href="https://github.com/NatanOliveiraslv/Desafio-grafos-distancia-creche" target="_blank" rel="noreferrer">Ver código <span>↗</span></a>
+        </article>
+        <article class="project-card">
+          <div class="project-card-top"><span>08 / FRONTEND</span><span class="project-symbol">◫</span></div>
+          <h3>React Costs</h3>
+          <p>Aplicação frontend para cadastro e gerenciamento de projetos e serviços.</p>
+          <div class="project-stack"><span>React</span><span>JavaScript</span></div>
+          <a class="card-link" href="https://github.com/NatanOliveiraslv/React-costs" target="_blank" rel="noreferrer">Ver código <span>↗</span></a>
+        </article>
+      </div>
+      <div class="projects-footer"><span>QUER VER MAIS?</span><a class="button button-outline" href="https://github.com/NatanOliveiraslv?tab=repositories" target="_blank" rel="noreferrer">Todos os repositórios <span>↗</span></a></div>
+    </section>
+
+    <section class="career-section section" id="trajetoria" aria-labelledby="trajetoria-title">
+      <div class="wrap">
+        <div class="section-label section-label-light"><span>04 / TRAJETÓRIA</span><span>TECNOLOGIA TAMBÉM É GENTE</span></div>
+        <div class="career-heading"><h2 id="trajetoria-title">O que aprendi<br><em>fora do editor.</em></h2><p>Minha experiência profissional é em suporte técnico. Foi nesse contexto que aprendi a investigar problemas reais, lidar com sistemas em operação e trabalhar junto de pessoas com diferentes necessidades.</p></div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-date">JAN 2024 — ATUAL</div>
+            <div class="timeline-marker"></div>
+            <div class="timeline-body"><h3>Técnico de Suporte Nível 2 <span>· TIVIT / Sicredi</span></h3><p>Comecei no suporte de TI e depois passei para o time de suporte da operação de WhatsApp. Atuo com Botmaker e ferramentas de gerenciamento no Salesforce, analiso requisições a APIs com Bruno e dados de atendimentos com Denodo. Também criei um agente no Copilot para apoiar a descrição e categorização de chamados e ajudo colegas no aprendizado dos processos.</p></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">NOV 2022 — JAN 2024</div>
+            <div class="timeline-marker"></div>
+            <div class="timeline-body"><h3>Help Desk Júnior <span>· Moovin</span></h3><p>Atendimento e suporte a uma plataforma de e-commerce. Investigação de erros por análise de logs, apoio a integrações com ERPs, gateways de pagamento e CRMs, documentação técnica e contato com desenvolvedores para resolução de problemas.</p></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">FEV 2020 — OUT 2021</div>
+            <div class="timeline-marker"></div>
+            <div class="timeline-body"><h3>Jovem Aprendiz <span>· SOPAL</span></h3><p>Apoio a rotinas administrativas e organização de atividades internas.</p></div>
+          </article>
+        </div>
+        <div class="education-line"><div><span class="education-label">FORMAÇÃO</span><h3>Ciência da Computação</h3><p>UniRitter · Concluído em dezembro de 2025</p></div><div class="education-stamp">BACHARELADO<br>2022 — 2025</div></div>
+      </div>
+    </section>
+
+    <section class="contact-section section wrap" id="contato" aria-labelledby="contato-title">
+      <div class="section-label"><span>05 / CONTATO</span><span>PORTAS ABERTAS</span></div>
+      <div class="contact-layout">
+        <div><p class="eyebrow">TEM UM PROJETO OU UMA OPORTUNIDADE?</p><h2 id="contato-title">Vamos trocar<br><em>uma ideia.</em></h2><p class="contact-copy">Estou aberto a conversar sobre desenvolvimento de software, projetos e oportunidades na área.</p></div>
+        <div class="contact-actions">
+          <a class="contact-email" href="mailto:natanoliveiraslv14@gmail.com">natanoliveiraslv14@gmail.com <span>↗</span></a>
+          <button class="copy-email" type="button" data-copy="natanoliveiraslv14@gmail.com">Copiar e-mail <span aria-hidden="true">⧉</span></button>
+          <a class="social-link" href="https://www.linkedin.com/in/natan-oliveira-silva/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a>
+          <a class="social-link" href="https://github.com/NatanOliveiraslv" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+        </div>
+      </div>
+      <div class="availability-note"><span class="status-dot"></span> Disponível para conversar sobre oportunidades em desenvolvimento de software.</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner"><a class="brand" href="#topo"><span class="brand-mark">n.</span><span>Natan Oliveira</span></a><span>Feito com HTML, CSS, JavaScript e curiosidade.</span><span>© <span id="current-year">2026</span> Natan Oliveira da Silva</span></div>
+  </footer>
+  <div class="toast" role="status" aria-live="polite"></div>
 </body>
 </html>

@@ -1,90 +1,62 @@
-/*=============== SHOW MENU ===============*/
-const navMenu = document.getElementById('nav-menu'),
-      navToggle = document.getElementById('nav-toggle'),
-      navClose = document.getElementById('nav-close')
+(() => {
+  const menuButton = document.querySelector('.menu-toggle');
+  const menu = document.querySelector('.main-nav');
+  const year = document.querySelector('#current-year');
+  const copyButton = document.querySelector('.copy-email');
+  const toast = document.querySelector('.toast');
 
-/*===== MENU SHOW =====*/
-/* Validate if constant exists */
-if(navToggle){
-    navToggle.addEventListener('click', () =>{
-        navMenu.classList.add('show-menu')
-    })
-}
+  if (year) year.textContent = new Date().getFullYear();
 
-/*===== MENU HIDDEN =====*/
-/* Validate if constant exists */
-if(navClose){
-    navClose.addEventListener('click', () =>{
-        navMenu.classList.remove('show-menu')
-    })
-}
+  if (menuButton && menu) {
+    const closeMenu = () => {
+      menu.classList.remove('is-open');
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.setAttribute('aria-label', 'Abrir menu');
+    };
 
-/*=============== REMOVE MENU MOBILE ===============*/
-const navLink = document.querySelectorAll('.nav__link')
-
-const linkAction = () =>{
-    const navMenu = document.getElementById('nav-menu')
-    // When we click on each nav__link, we remove the show-menu class
-    navMenu.classList.remove('show-menu')
-}
-navLink.forEach(n => n.addEventListener('click', linkAction))
-
-/*=============== CHANGE BACKGROUND HEADER ===============*/
-const scrollHeader = () =>{
-    const header = document.getElementById('header')
-    // When the scroll is greater than 50 viewport height, add the scroll-header class to the header tag
-    if(this.scrollY >= 50) header.classList.add('scroll-header'); 
-    else header.classList.remove('scroll-header')
-}
-window.addEventListener('scroll', scrollHeader)
-
-/*=============== SCROLL SECTIONS ACTIVE LINK ===============*/
-const sections = document.querySelectorAll('section[id]')
-    
-const scrollActive = () => {
-    const scrollY = window.pageYOffset
-
-    sections.forEach(current =>{
-        const sectionHeight = current.offsetHeight,
-              sectionTop = current.offsetTop - 58,
-              sectionId = current.getAttribute('id'),
-              sectionsClass = document.querySelector('.nav__menu a[href*=' + sectionId + ']')
-
-        if(scrollY > sectionTop && scrollY <= sectionTop + sectionHeight){
-            if(sectionsClass) sectionsClass.classList.add('active-link')
-        }else{
-            if(sectionsClass) sectionsClass.classList.remove('active-link')
-        }                                                    
-    })
-}
-window.addEventListener('scroll', scrollActive)
-
-/*=============== SCROLL REVEAL ANIMATION ===============*/
-// Add a simple fade-in effect to elements as they scroll into view
-const observerOptions = {
-    root: null,
-    rootMargin: '0px',
-    threshold: 0.15
-};
-
-const observer = new IntersectionObserver((entries, observer) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.style.opacity = '1';
-            entry.target.style.transform = 'translateY(0)';
-            observer.unobserve(entry.target);
-        }
+    menuButton.addEventListener('click', () => {
+      const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
+      menuButton.setAttribute('aria-expanded', String(!isOpen));
+      menuButton.setAttribute('aria-label', isOpen ? 'Abrir menu' : 'Fechar menu');
+      menu.classList.toggle('is-open', !isOpen);
     });
-}, observerOptions);
 
-// Apply initial styles and observe elements
-document.addEventListener('DOMContentLoaded', () => {
-    const hiddenElements = document.querySelectorAll('.section__title, .home__data, .home__handle, .about__img, .about__data, .skills__content, .experience__content, .projects__card, .contact__card');
-    
-    hiddenElements.forEach((el) => {
-        el.style.opacity = '0';
-        el.style.transform = 'translateY(30px)';
-        el.style.transition = 'all 0.6s ease-out';
-        observer.observe(el);
+    menu.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeMenu));
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') closeMenu();
     });
-});
+    document.addEventListener('click', (event) => {
+      if (!menu.contains(event.target) && !menuButton.contains(event.target)) closeMenu();
+    });
+  }
+
+  let toastTimer;
+  const showToast = (message) => {
+    if (!toast) return;
+    toast.textContent = message;
+    toast.classList.add('is-visible');
+    window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(() => toast.classList.remove('is-visible'), 2400);
+  };
+
+  if (copyButton) {
+    copyButton.addEventListener('click', async () => {
+      const email = copyButton.dataset.copy;
+      try {
+        await navigator.clipboard.writeText(email);
+        showToast('E-mail copiado. Obrigado pelo contato!');
+      } catch {
+        const temporaryInput = document.createElement('textarea');
+        temporaryInput.value = email;
+        temporaryInput.setAttribute('readonly', '');
+        temporaryInput.style.position = 'absolute';
+        temporaryInput.style.left = '-9999px';
+        document.body.appendChild(temporaryInput);
+        temporaryInput.select();
+        const copied = document.execCommand('copy');
+        temporaryInput.remove();
+        showToast(copied ? 'E-mail copiado.' : `E-mail: ${email}`);
+      }
+    });
+  }
+})();
